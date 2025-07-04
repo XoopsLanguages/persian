@@ -14,7 +14,7 @@ define('_OXYGEN_VERSION_XOOPS', 'نسخه XOOPS');
 define('_OXYGEN_VERSION_PHP', 'نسخه PHP');
 define('_OXYGEN_VERSION_SMARTY', 'نسخه Smarty');
 define('_OXYGEN_VERSION_MYSQL', 'نسخه MySQL');
-define('_OXYGEN_Server_API', 'API سرور');
+define('_OXYGEN_SERVER_API', 'API سرور');
 define('_OXYGEN_OS', 'سیستمعامل');
 define('_OXYGEN_ABOUT', 'درباره XOOPS');
 define('_OXYGEN_ABOUT_TEXT', 'برای جزئیات بیشتر، صفحه <a href="https://xoops.org/modules/wfchannel/" rel="external">همه چیز درباره XOOPS</a> را بخوانید.');
