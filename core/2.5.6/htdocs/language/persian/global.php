@@ -8,46 +8,46 @@ define('_FETCHING','بارگزاری ...');
 define('_TAKINGBACK','بازگشت به جایی که قبلا بودید');
 define('_LOGOUT','خروج');
 define('_SUBJECT','عنوان');
-define('_MESSAGEICON','نشانه‌ی پيام');
-define('_COMMENTS','نظر‌ها');
-define('_POSTANON','فرستنده‌ی ناشناس');
+define('_MESSAGEICON','نشانهی پيام');
+define('_COMMENTS','نظرها');
+define('_POSTANON','فرستندهی ناشناس');
 define('_DISABLESMILEY','بستن شکلک');
 define('_DISABLEHTML','HTML بستن');
-define('_PREVIEW','پيش‌نمايش');
+define('_PREVIEW','پيشنمايش');
 define('_GO','برو');
 define('_NESTED','تو در تو');
 define('_NOCOMMENTS','هيچ نظری نيست');
-define('_FLAT','يک صفحه‌ای');
-define('_THREADED','شاخه‌ای');
+define('_FLAT','يک صفحهای');
+define('_THREADED','شاخهای');
 define('_OLDESTFIRST','اول قديمی ها');
-define('_NEWESTFIRST','اول تازه‌ها');
+define('_NEWESTFIRST','اول تازهها');
 define('_MORE','بیشتر...');
-define('_MULTIPAGE',' برای چند صفحه‌ای کردن نوشته خود در ابتدای آغاز صفحه بعدی جمله‌ی <font color=red>[pagebreak]</font> را قرار دهيد');
-define('_IFNOTRELOAD','در صورتی که صفحه‌ی جديد نیامد <a href=\'%s\'>اینجا</a> را کليک کنيد.');
+define('_MULTIPAGE',' برای چند صفحهای کردن نوشته خود در ابتدای آغاز صفحه بعدی جملهی <font color=red>[pagebreak]</font> را قرار دهيد');
+define('_IFNOTRELOAD','در صورتی که صفحهی جديد نیامد <a href=\'%s\'>اینجا</a> را کليک کنيد.');
 // Error messages issued by XoopsObject::cleanVars()
 define('_XOBJ_ERR_REQUIRED','%s لازم است');
 define('_XOBJ_ERR_SHORTERTHAN','%s باید کمتر از %d نویسه داشته باشد.');
 //%%%%%%	File Name themeuserpost.php 	%%%%%
-define('_PROFILE','ويژگی‌های فردی');
+define('_PROFILE','ويژگیهای فردی');
 define('_POSTEDBY','فرستنده');
 define('_VISITWEBSITE','نمایش سایت');
 define('_SENDPMTO',' ارسال پيام شخصی به %s');
 define('_SENDEMAILTO',' ارسال نامه به %s');
-define('_ADD','‌اضافه کردن');
+define('_ADD','اضافه کردن');
 define('_REPLY','پاسخ');
 define('_DATE','تاريخ');   // Posted date
 //%%%%%%	File Name admin_functions.php 	%%%%%
 define('_MAIN','اصلی');
 define('_MANUAL','راهنما');
 define('_INFO','اطلاعات');
-define('_CPHOME','صفحه‌ی‌کنترل');
-define('_YOURHOME','صفحه‌ی‌اول');
+define('_CPHOME','صفحهیکنترل');
+define('_YOURHOME','صفحهیاول');
 //%%%%%%	File Name misc.php (who's-online popup)	%%%%%
 define('_WHOSONLINE','چه کسانی در سايت هستند');
 define('_GUESTS','مهمان');
 define('_MEMBERS','عضو');
-define('_ONLINEPHRASE','<strong>%s</strong> کاربر آن‌لاين است');
-define('_ONLINEPHRASEX','<strong>%s</strong> کاربر در حال مشاهده‌ی سایت <b>%s</b>');
+define('_ONLINEPHRASE','<strong>%s</strong> کاربر آنلاين است');
+define('_ONLINEPHRASEX','<strong>%s</strong> کاربر در حال مشاهدهی سایت <b>%s</b>');
 define('_CLOSE','بستن');  // Close window
 //%%%%%%	File Name module.textsanitizer.php 	%%%%%
 define('_QUOTEC','نقل قول:');
@@ -59,7 +59,7 @@ define('_YES','بله');
 define('_EDIT','ويرايش');
 define('_DELETE','حذف');
 define('_SUBMIT','ارسال');
-define('_MODULENOEXIST','ماژول انتخاب‌شده وجود ندارد');
+define('_MODULENOEXIST','ماژول انتخابشده وجود ندارد');
 define('_ALIGN','چينش');
 define('_LEFT','چپ');
 define('_CENTER','ميان');
@@ -67,41 +67,41 @@ define('_RIGHT','راست');
 define('_FORM_ENTER','لطفا %s را وارد کنيد');
 define('_MUSTWABLE','پرونده %s باید بر روی کارگزار قابل نوشتن (writeble) باشد!');
 // Module info
-define('_PREFERENCES','ويژگی‌ها');
+define('_PREFERENCES','ويژگیها');
 define('_VERSION','نسخه');
 define('_DESCRIPTION','توضيح');
 define('_AUTHOR','نویسنده');
-define('_CREDITS','دست‌اندرکاران');
+define('_CREDITS','دستاندرکاران');
 define('_LICENCE','مجوز');
 define('_ERRORS','خطاها');
 define('_NONE','هيچ يک');
 define('_ON','در تاريخ');
 define('_READS','بار خوانده شده');
-define('_WELCOMETO','به %s خوش‌آمديد');
+define('_WELCOMETO','به %s خوشآمديد');
 define('_SEARCH','جستجو');
 define('_ALL','همه');
 define('_TITLE','عنوان');
-define('_OPTIONS','گزينه‌ها');
+define('_OPTIONS','گزينهها');
 define('_QUOTE','نقل قول');
 define('_LIST','فهرست');
 define('_LOGIN','ورود کاربر');
-define('_USERNAME','شناسه‌ی کاربری: ');
+define('_USERNAME','شناسهی کاربری: ');
 define('_PASSWORD','رمزعبور: ');
 define('_SELECT','انتخاب');
 define('_IMAGE','تصوير');
 define('_SEND','بفرست');
 define('_CANCEL','بازگشت');
-define('_ASCENDING','مرتب‌سازی افزايشی');
+define('_ASCENDING','مرتبسازی افزايشی');
 define('_DESCENDING','مرتب سازی کاهشی');
 define('_BACK','بازگشت');
-define('_NOTITLE','بدون‌عنوان');
+define('_NOTITLE','بدونعنوان');
 /**
 * Image manager
 */
 define("_MD_ADDIMGCAT","اضافه کردن شاخه");
 define("_MD_IMGCATNAME","نام شاخه");
-define("_MD_IMGCATRGRP","انتخاب گروه‌های مجاز برای استفاده از تصاویر مدیریت");
-define("_MD_IMGCATWGRP","انتخاب گروه‌های مجاز برای بارگذاری تصاویر مدیریت");
+define("_MD_IMGCATRGRP","انتخاب گروههای مجاز برای استفاده از تصاویر مدیریت");
+define("_MD_IMGCATWGRP","انتخاب گروههای مجاز برای بارگذاری تصاویر مدیریت");
 define("_MD_IMGCATWEIGHT","تعیین محل قرارگیری در مدیریت تصاویر");
 define("_MD_IMGCATDISPLAY","نمایش");
 define("_MD_IMGCATSTRTYPE","تصویر بارگذاری شد در:");
@@ -110,7 +110,7 @@ define("_MD_ASFILE","ذخیره به صورت فایل (در شاخه uploads)")
 define("_MD_INDB","ذخیره در پایگاه داده ها (as binary \"blob\" data)");
 define('_IMGMANAGER','مدير تصاوير');
 define('_NUMIMAGES','تصوير %s');
-define('_ADDIMAGE','اضافه‌کردن پرونده‌ی تصوير جديد');
+define('_ADDIMAGE','اضافهکردن پروندهی تصوير جديد');
 define('_IMAGENAME','نام');
 define('_IMGMAXSIZE','محدوديت حجم (کیلوبایت)');
 define('_IMGMAXWIDTH','محدوديت طول(پیکسل)');
@@ -118,12 +118,12 @@ define('_IMGMAXHEIGHT','محدوديت عرض (پیکسل)');
 define('_IMAGECAT','دسته:');
 define('_IMAGEFILE','نام فايل:');
 define('_IMGWEIGHT','چگونگی نمايش ');
-define('_IMGDISPLAY','تصوير نمايش داده‌شود؟');
+define('_IMGDISPLAY','تصوير نمايش دادهشود؟');
 define('_IMAGEMIME','نوع MIME:');
-define('_FAILFETCHIMG','موفق به دريافت پرونده‌ی فرستاده‌شده %s نشديم');
-define('_FAILSAVEIMG','ٔذخيره %s در پايگاه‌داده به مشکل برخورد');
-define('_NOCACHE','بدون ذخيره‌سازی');
-define('_CLONE','نسخه‌برداری');
+define('_FAILFETCHIMG','موفق به دريافت پروندهی فرستادهشده %s نشديم');
+define('_FAILSAVEIMG','ٔذخيره %s در پايگاهداده به مشکل برخورد');
+define('_NOCACHE','بدون ذخيرهسازی');
+define('_CLONE','نسخهبرداری');
 //%%%%%	File Name class/xoopsform/formmatchoption.php 	%%%%%
 define('_STARTSWITH','آغاز با');
 define('_ENDSWITH','پايان با');
@@ -137,20 +137,20 @@ define('_SIZE','اندازه');  // font size
 define('_FONT','قلم');  // font family
 define('_COLOR','رنگ');  // font color
 define('_EXAMPLE','نمونه');
-define('_ENTERURL','لطفا آدرس پیوندی را که می‌خواهید به نوشته‌ی خود اضافه کنید را وارد کنید:');
+define('_ENTERURL','لطفا آدرس پیوندی را که میخواهید به نوشتهی خود اضافه کنید را وارد کنید:');
 define('_ENTERWEBTITLE','لطفا نام پیوند را وارد کنید:');
-define('_ENTERIMGURL','لطفا آدرس عکسی را که می‌خواهید به نوشته‌ی خود اضافه کنید وارد کنید');
-define('_ENTERIMGPOS','حالا مکانی را که می‌خواهید عکس در صفحه قرار بگیرد مشخص کنید');
+define('_ENTERIMGURL','لطفا آدرس عکسی را که میخواهید به نوشتهی خود اضافه کنید وارد کنید');
+define('_ENTERIMGPOS','حالا مکانی را که میخواهید عکس در صفحه قرار بگیرد مشخص کنید');
 define('_IMGPOSRORL','\'R\' یا \'r\' برای راست ،\'L\' یا \'l\' برای چپ، و برای اینکه عکس بدون تعین مکان قرار بگیرد این باکس را خالی رها کنید.');
-define('_ERRORIMGPOS','خطا در وارد کردن مکان قرار‌گیری عکس');
-define('_ENTEREMAIL','آدرس پست‌الکترونیکی را که میخواهید به نوشته خود اضافه کنید وارد کنید');
-define('_ENTERCODE','کدی را که می‌خواهید به نوشته‌ی خود اضافه کنید وارد کنید.');
-define('_ENTERQUOTE','متنی را که می‌خواهید به عنوان نقل قول به نوشته‌ی خود اضافه کنید وارد کنید');
+define('_ERRORIMGPOS','خطا در وارد کردن مکان قرارگیری عکس');
+define('_ENTEREMAIL','آدرس پستالکترونیکی را که میخواهید به نوشته خود اضافه کنید وارد کنید');
+define('_ENTERCODE','کدی را که میخواهید به نوشتهی خود اضافه کنید وارد کنید.');
+define('_ENTERQUOTE','متنی را که میخواهید به عنوان نقل قول به نوشتهی خود اضافه کنید وارد کنید');
 define('_ENTERTEXTBOX','لطفا متن را داخل باکس وارد کنید');
-define('_ALLOWEDCHAR','حداکثر مجاز طول نویسه‌ها: ');
-define('_CURRCHAR','طول نویسه‌ها در حال حاضر: ');
+define('_ALLOWEDCHAR','حداکثر مجاز طول نویسهها: ');
+define('_CURRCHAR','طول نویسهها در حال حاضر: ');
 define('_PLZCOMPLETE','لطفا عنوان نوشته و متن داخل نوشته را کامل کنید');
-define('_MESSAGETOOLONG','نوشته‌ی شما طولانی است');
+define('_MESSAGETOOLONG','نوشتهی شما طولانی است');
 /**
 * xoops smilie
 */

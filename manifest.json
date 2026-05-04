@@ -1,0 +1,79 @@
+{
+  "language": "persian",
+  "code": "fa",
+  "name": "Persian",
+  "nativeName": "فارسی",
+  "rtl": true,
+  "maintainers": [
+    "XoopsLanguages Team"
+  ],
+  "core": {
+    "2.3.3": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.3.3.zip"
+    },
+    "2.4.0": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.4.0.zip"
+    },
+    "2.4.1": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.4.1.zip"
+    },
+    "2.4.2": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.4.2.zip"
+    },
+    "2.4.3": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.4.3.zip"
+    },
+    "2.4.4": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.4.4.zip"
+    },
+    "2.4.5": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.4.5.zip"
+    },
+    "2.5.0": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.5.0.zip"
+    },
+    "2.5.0-mini": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.5.0-mini.zip"
+    },
+    "2.5.3": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.5.3.zip"
+    },
+    "2.5.5": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.5.5.zip"
+    },
+    "2.5.6": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.5.6.zip"
+    },
+    "releases": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-releases.zip"
+    },
+    "trunk": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-trunk.zip"
+    },
+    "2.7.0": {
+      "lifecycle": "active",
+      "coverage": 99.7,
+      "provided": 3090,
+      "required": 3098,
+      "updated": "2026-05-04",
+      "download": "https://github.com/XoopsLanguages/persian/releases/download/latest/persian-core-2.7.0.zip",
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/persian/master/manifest.json"
+    }
+  },
+  "modules": {},
+  "themes": {}
+}
