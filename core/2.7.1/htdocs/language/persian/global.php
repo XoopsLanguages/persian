@@ -312,7 +312,7 @@ define('_DB_QUERY_ERROR', 'اجرای پرس‌وجو ناموفق بود! SQL: 
 // Guards allow RTL language packs (e.g. Arabic, Hebrew) to define these
 // constants in their own global.php before this English fallback loads.
 if (!defined('_TEXT_DIRECTION')) {
-    define('_TEXT_DIRECTION', 'ltr'); // or 'rtl'
+    define('_TEXT_DIRECTION', 'rtl');
 }
 
 if (!defined('_RTL')) {
