@@ -1,0 +1,738 @@
+تفاوت های زبان
+=====================
+
+در زیر تفاوت زبان از یک نسخه به نسخه بعدی آورده شده است.
+
+
+================================
+2026/08: Version 2.7.3-Final
+================================
+/htdocs/language/english/user.php
+- افزوده شد define('_US_SURETOLOGOUT', 'Are you sure you want to log out?');
+  (اکنون خروج از سیستم در صورتی که درخواست فاقد توکن نشست باشد، تأیید می‌خواهد)
+
+================================
+2026/08: Version 2.7.3-RC1
+================================
+/htdocs/class/xoopseditor/sceditor/language/english.php (فایل جدید — ویرایشگر SCEditor)
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR', 'SCEditor (BBCode)');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_STRIKE', 'Strikethrough');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_LEFT', 'Align left');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_CENTER', 'Align center');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_RIGHT', 'Align right');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_SIZE', 'Font Size');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_SIZE_PROMPT', 'Size (%s):');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_EMAIL', 'Email');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_EMAIL_PROMPT', 'Email address:');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_SITEURL', 'Site URL');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_SITEURL_PROMPT', 'Site-relative path:');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_QUOTE', 'Quote');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_CODE', 'Code');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_LIST', 'Bulleted list');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_IMAGE', 'Image');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_IMAGE_PROMPT', 'Image URL:');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE', 'YouTube');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE_PROMPT', 'YouTube URL or video ID:');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Width:');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Height:');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki link');
+- افزوده شد define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki page:');
+
+================================
+2026/07: Version 2.7.1-Final
+================================
+/htdocs/themes/xbootstrap5/language/english/main.php
+- افزوده شد define('THEME_COMMENT_OPTIONS', 'Comment View Options');
+  (از قبل در themes/xswatch5 موجود است؛ برای یکسان‌سازی اینجا نیز افزوده شد)
+
+ثابت‌های پیام خصوصی به پیشوندهای استاندارد _MD_ / _AM_ / _MI_ تغییر نام یافتند.
+مقادیر انگلیسی بدون تغییر مانده‌اند، بنابراین مترجمان فقط باید نام ثابت‌ها را در فایل‌های
+خودشان تغییر دهند - نیازی به ترجمهٔ مجدد نیست.
+
+/htdocs/language/english/pmsg.php
+- تغییر نام یافت _PM_* -> _MD_PM_* (35 ثابت, مثلاً _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/main.php
+- تغییر نام یافت _PM_* -> _MD_PM_* (69 ثابت, مثلاً _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/admin.php
+- تغییر نام یافت _PM_AM_* -> _AM_PM_* (8 ثابت, مثلاً _PM_AM_PRUNE -> _AM_PM_PRUNE)
+
+/htdocs/modules/pm/language/english/modinfo.php
+- تغییر نام یافت _PM_MI_* -> _MI_PM_* (18 ثابت, مثلاً _PM_MI_NAME -> _MI_PM_NAME)
+
+================================
+2026/05/17: Version 2.7.1-Betas/RC1
+================================
+/htdocs/modules/system/language/english/admin/blocksadmin.php
+- افزوده شد define('_AM_SYSTEM_BLOCKS_INVALID_CLONE', 'Invalid block parameters.');
+
+================================
+30/03/2025: نسخه 2.7.0-بتا (قبلاً به عنوان نسخه 2.5.12-بتا منتشر شده بود)
+================================
+/htdocs/install/language/english/install.php
+- افزوده شد define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
+- افزوده شد define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+/htdocs/modules/system/language/english/admin/modulesadmin.php
+- افزوده شد define('_AM_SYSTEM_MODULES_CONFIG_DATA_INVALID', ' ERROR: Skipped malformed config entry %s. ');
+
+/htdocs/modules/system/language/english/admin.php
+- افزوده شد define('_AM_SYSTEM_MENUS', 'Menus');
+- افزوده شد define('_AM_SYSTEM_MENUS_DESC', 'مدیریت منوهای ناوبری سایت');
+
+/htdocs/modules/system/language/english/modinfo.php
+- افزوده شد define('_MI_SYSTEM_MENUS_ACTIVE', 'فعال کردن سیستم منو');
+- افزوده شد define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'سیستم مدیریت منوی داخلی را برای ناوبری سایت فعال کنید');
+
+/htdocs/modules/system/language/english/admin/menus.php (فایل جدید)
+- افزوده شد define('_AM_SYSTEM_MENUS_NAV_MAIN', 'مدیر منو');
+- افزوده شد define('_AM_SYSTEM_MENUS_NAV_BACK', 'بازگشت به فهرست منو');
+- افزوده شد define('_AM_SYSTEM_MENUS_NAV_CATEGORY', 'نمایش دسته');
+- افزوده شد define('_AM_SYSTEM_MENUS_NAV_TIPS', '<strong>نکات:</strong><ul>...');
+- افزوده شد define('_AM_SYSTEM_MENUS_ACTIVE', 'فعال');
+- افزوده شد define('_AM_SYSTEM_MENUS_ACTIVE_YES', 'فعال');
+- افزوده شد define('_AM_SYSTEM_MENUS_ACTIVE_NO', 'غیرفعال');
+- افزوده شد define('_AM_SYSTEM_MENUS_SAVED', 'با موفقیت ذخیره شد');
+- افزوده شد define('_AM_SYSTEM_MENUS_DELETED', 'با موفقیت حذف شد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ORDER_SAVED', 'سفارش ذخیره شد');
+- افزوده شد define('_AM_SYSTEM_MENUS_LISTCAT', 'لیست دسته ها');
+- افزوده شد define('_AM_SYSTEM_MENUS_LISTITEM', 'List Items');
+- افزوده شد define('_AM_SYSTEM_MENUS_ADDCAT', 'Add Category');
+- افزوده شد define('_AM_SYSTEM_MENUS_EDITCAT', 'ویرایش دسته');
+- افزوده شد define('_AM_SYSTEM_MENUS_DELCAT', 'Delete Category');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATTITLE', 'عنوان دسته');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATTITLE_DESC', 'نام ثابت زبان (به عنوان مثال MENUS_HOME) را می توان در اینجا استفاده کرد تا برچسب قابل ترجمه باشد.');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATPREFIX', 'پیشوند (HTML)');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATPREFIX_DESC', 'نشانه گذاری اختیاری قبل از عنوان دسته, مانند نماد فونت عالی نشان داده شده است.');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATSUFFIX', 'پسوند (HTML)');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATSUFFIX_DESC', 'نشانه گذاری اختیاری بعد از عنوان دسته نشان داده شده است.');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATURL', 'URL');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATURL_DESC', 'پیوند برای خود دسته, مانند "index.php" یا یک URL مطلق.');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATTARGET', 'Link Target');
+- افزوده شد define('_AM_SYSTEM_MENUS_CATPOSITION', 'موقعیت');
+- define('_AM_SYSTEM_MENUS_DELCAT_CONFIRM', 'آیا مطمئن هستید که می خواهید دسته "%s" و همه موارد آن را حذف کنید اضافه شد؟');
+- افزوده شد define('_AM_SYSTEM_MENUS_ADDITEM', 'Add Item');
+- افزوده شد define('_AM_SYSTEM_MENUS_EDITITEM', 'ویرایش آیتم');
+- افزوده شد define('_AM_SYSTEM_MENUS_DELITEM', 'حذف مورد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMTITLE', 'عنوان مورد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMTITLE_DESC', 'نام ثابت زبان را می توان در اینجا استفاده کرد تا برچسب قابل ترجمه باشد.');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMPREFIX', 'پیشوند (HTML)');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMPREFIX_DESC', 'نشانه گذاری اختیاری قبل از عنوان مورد نشان داده شده است, مانند نماد فونت عالی.');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMSUFFIX', 'پسوند (HTML)');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMSUFFIX_DESC', 'نشانهگذاری اختیاری بعد از عنوان مورد نشان داده شده است. از <{xoInboxCount}> جایبان پشتیبانی میکند.');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMURL', 'URL');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMTARGET', 'Link Target');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMPOSITION', 'Position');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMPARENT', 'مورد والد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ITEMCATEGORY', 'Category');
+- افزوده شد define('_AM_SYSTEM_MENUS_DELITEM_CONFIRM', 'آیا مطمئن هستید که می خواهید مورد "%s" و موارد فرعی آن را حذف کنید؟');
+- افزوده شد define('_AM_SYSTEM_MENUS_TARGET_SELF', 'Same window');
+- افزوده شد define('_AM_SYSTEM_MENUS_TARGET_BLANK', 'پنجره جدید');
+- define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY', 'گروه هایی که می توانند این دسته را ببینند');
+- افزوده شد define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY_DESC', 'کاربران باید قبل از اینکه هر یک از موارد آن قابل مشاهده شود, دسترسی به دسته داشته باشند.');
+- define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM', 'گروه هایی که می توانند این مورد را ببینند');
+- افزوده شد define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM_DESC', 'مجوزهای آیتم پس از مجوز دسته والد بررسی می شوند.');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_CATNOTFOUND', 'دسته پیدا نشد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_CATPROTECTED', 'نمی توان یک دسته محافظت شده را حذف کرد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_CATINACTIVE', 'نمی توان فعال کرد: دسته غیرفعال است');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMNOTFOUND', 'مورد پیدا نشد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMPROTECTED', 'نمی توان یک مورد محافظت شده را حذف کرد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMPARENT', 'مورد والد نامعتبر انتخاب شد');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMCYCLE', 'نمی توان والد را تنظیم کرد: یک مرجع دایره ای ایجاد می کند');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMDEPTH', 'از حداکثر عمق تودرتو (3 سطح) فراتر رفت');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_PARENTINACTIVE', 'نمی توان فعال کرد: مورد والد غیر فعال است');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_NOITEMS', 'هیچ آیتم زیرمنو در این دسته وجود ندارد.');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMEDIT', 'این مورد را قبل از ویرایش فعال کنید');
+- افزوده شد define('_AM_SYSTEM_MENUS_ERROR_ITEMDISABLE', 'این مورد را قبل از حذف آن فعال کنید');
+- افزوده شد define('MENUS_HOME', 'Home');
+- افزوده شد define('MENUS_ADMIN', 'Administration');
+- افزوده شد define('MENUS_ACCOUNT', 'Account');
+- افزوده شد define('MENUS_ACCOUNT_EDIT', 'ویرایش حساب');
+- افزوده شد define('MENUS_ACCOUNT_LOGIN', 'Login');
+- افزوده شد define('MENUS_ACCOUNT_LOGOUT', 'Logout');
+- افزوده شد define('MENUS_ACCOUNT_REGISTER', 'Sign Up');
+- افزوده شد define('MENUS_ACCOUNT_MESSAGES', 'پیام ها');
+- افزوده شد define('MENUS_ACCOUNT_NOTIFICATIONS', 'اعلان ها');
+- افزوده شد define('MENUS_ACCOUNT_TOOLBAR', 'Toolbar');
+
+/htdocs/modules/system/constants.php
+- افزوده شد define('XOOPS_SYSTEM_MENUS', 19);
+
+/htdocs/modules/system/language/english/blocks.php
+-added define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "مسدود کردن "محتوای انتظار" از XOOPS 2.5.11 منسوخ شده است, لطفاً از ماژول انتظار استفاده کنید");
+
+/htdocs/install/language/english/welcome.php
+- نسخه های به روز شده PHP و MySQL
+
+/htdocs/modules/pm/language/english/main.php
+- updated define('_MD_PM_EMAIL_DESC', '%s عزیز, این پیامی است که از حساب شما در ' . $GLOBALS['xoopsConfig']['sitename'] منتقل شده است);
+- به روز شد define('_MD_PM_EMAIL_DESC', '%s عزیز, این پیامی است که از حساب شما در ' . $GLOBALS['xoopsConfig']['sitename'] منتقل شده است);
+
+/htdocs/language/english/user.php
+- به روز شد define('_US_SORRYNOTFOUND', 'با عرض پوزش, هیچ اطلاعات کاربری مربوطه یافت نشد.');
+- updated define('_US_SORRYNOTFOUND', 'اگر حسابی با اطلاعات ارائه شده مطابقت داشته باشد, درخواست شما را پردازش خواهیم کرد. اگر به زودی ایمیلی دریافت نکردید, لطفاً پوشه هرزنامه خود را بررسی کنید یا با مدیر سایت تماس بگیرید.');
+
+- بهروزرسانی شده define('_US_PWDMAILED', 'رمز عبور برای %s پست شده.');
+- updated define('_US_PWDMAILED', 'اگر حسابی برای این ایمیل وجود داشته باشد, دستورالعمل بازنشانی رمز عبور را دریافت خواهید کرد. در صورت نیاز پوشه هرزنامه خود را بررسی کنید یا با مدیر سایت تماس بگیرید.');
+
+- به روز شد define('_US_CONFMAIL', 'ایمیل تأیید برای %s پست شد.');
+- updated define('_US_CONFMAIL', 'اگر حسابی برای این ایمیل وجود داشته باشد, دستورالعمل های بازنشانی رمز عبور را دریافت خواهید کرد. در صورت نیاز پوشه هرزنامه خود را بررسی کنید یا با مدیر سایت تماس بگیرید.');
+
+/htdocs/class/xoopseditor/tinymce5/language/english.php
+- تغییر نام _XOOPS_EDITOR_TINYMCE_LANGUAGE5 به _XOOPS_EDITOR_TINYMCE5_LANGUAGE
+
+/htdocs/modules/system/themes/transition/language/english/admin.php
+- تغییر نام _OXYGEN_Server_API به _OXYGEN_SERVER_API
+
+/htdocs/modules/system/language/english/admin/preferences.php.
+- افزوده شد define('_MD_AM_SENDMAIL_NOT_FOUND', 'Sendmail باینری یافت نشد. لطفاً پیکربندی سرور خود را بررسی کنید.');
+- افزوده شد define('_MD_AM_SENDMAIL_HELP_MISSING_BIN', 'هیچ باینری معتبری سازگار با sendmail شناسایی نشد. یک MTA (به عنوان مثال Postfix, msmtp) نصب کنید یا در تنظیمات برگزیده به SMTP بروید.');
+
+/htdocs/modules/system/language/english/admin/users.php
+- افزوده شد define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'گروه ناشناس');
+
+/htdocs/modules/system/language/english/comment.php
+- define('_CM_ADDCOMMENT', 'Add Comment');
+
+
+/htdocs/install/language/english/install.php
+- define('_WEBSITE_NAME', 'XOOPS Site');
+- define('_WEBSITE_SLOGAN', 'فقط از آن استفاده کن!');
+- افزوده شد define('_WEBSITE_META_KEYWORDS', 'xoops, چارچوب برنامه وب, cms, سیستم مدیریت محتوا');
+- define('_WEBSITE_FOOTER', "طراحی شده توسط XOOPS © 2001-{X_YEAR} <a href='https://xoops.org' rel='external' title='The XOOPS Project'>پروژه XOOPS</a>");
+- افزوده شد define('_WEBSITE_COPYRIGHT', 'Copyright © 2001-{X_YEAR}');
+- افزوده شد define('_WEBSITE_DESCRIPTION', 'XOOPS یک اسکریپت پورتال منبع باز مبتنی بر شی گرا پویا است که به زبان PHP نوشته شده است.');
+- افزوده شد define('_WEBSITE_CENSOR_REPLACE', 'OOPS');
+
+
+================================
+2023/10/01: نسخه 2.5.11-نهایی
+================================
+/language/english/uploader.php
+-added define('_ER_UP_MODE_NOT_CHANGED', 'فایل آپلود شد, اما نتوانست حالت را تغییر دهد');
+
+================================
+2023/10/01: نسخه 2.5.11-RC3
+================================
+
+فایل های تغییر یافته:
+upgrade/language/english/upgrade.php
+upgrade/language/english/smarty3.php
+
+htdocs/class/xoopseditor/tinymce/language/english.php
+- افزوده شد define('_FAILGETIMG', 'دریافت تصویر %s ناموفق بود');
+
+/htdocs/modules/system/language/english/modinfo.php
+- افزوده شد define('_MI_DEFAULT_NOTIFICATION_METHOD_DISABLE', 'موقتا غیرفعال شود');
+- افزوده شد define('_MI_DEFAULT_NOTIFICATION_METHOD_EMAIL', 'ایمیل');
+- افزوده شد define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'پیام خصوصی');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- افزوده شد define('_MD_AM_DEFAULT_NOTIFICATION_METHOD', 'روش اطلاع رسانی پیش فرض');
+- افزوده شد define('_MD_AM_DEFAULT_NOTIFICATION_METHOD_DESC', 'برای کاربران جدید هنگامی که در اعلانهای مثلاً یک انجمن مشترک میشوند.');
+- افزوده شد define('_MD_AM_MODULEPREF',
+
+
+================================
+2023/03/19: نسخه 2.5.11-RC1
+================================
+
+فایل های تغییر یافته:
+htdocs/language/english/global.php
+- افزوده شد define('_DB_QUERY_ERROR', 'Query Failed! SQL: %s - خطا:');
+- افزوده شد define('_PRINT', 'Print');
+- افزوده شد define('_PDF', 'PDF');
+- افزوده شد define('_OFF', 'Off');
+
+================================
+2021/09/02: نسخه 2.5.11-بتا
+================================
+
+فایل های تغییر یافته:
+htdocs/language/english/admin.php
+- افزوده شد define('_AD_WARNING_NO_XML', 'افزونه PHP XML برای این تابع مورد نیاز است.');
+
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- افزوده شد define('_AM_ADMINSTATS_LAST_MONTH', 'ماه گذشته');
+- افزوده شد define('_AM_ADMINSTATS_LAST_WEEK', 'هفته گذشته');
+- افزوده شد define('_AM_ADMINSTATS_LAST_DAY', 'آخرین روز');
+- افزوده شد define('_AM_ADMINSTATS_LAST_HOUR', 'Last Hour');
+
+htdocs/language/english/global.php
+- افزوده شد define('_PRINT', 'Print');
+- افزوده شد define('_PDF', 'PDF');
+- افزوده شد define('_OFF', 'Off');
+- تغییر یافت define('_ON', 'On'); //از "روی"
+
+htdocs/language/english/global.php
+- تغییر یافت define('_SIZE', 'Size'); // اندازه فونت
+- تغییر یافت define('_FONT', 'Font'); // خانواده فونت
+- تغییر یافت define('_COLOR', 'Color'); // رنگ فونت
+
+htdocs/install/language/english/install.php
+- افزوده شد define('ERR_COPY_CONFIG_FILE', 'نمی توان فایل پیکربندی %s را کپی کرد');
+
+htdocs/install/language/english/welcome.php
+- نسخههای پیشنهادی PHP و MySQL تغییر کرد, پیوندها به "https:" تغییر یافتند.
+
+htdocs/modules/system/language/english/admin/preferences.php
+- تغییر یافت define('_MD_AM_SMTPHOSTDESC', 'یا یک نام میزبان یا چند نام میزبان با نقطه ویرگول.<br>همچنین میتوانید با استفاده از این قالب برای هر میزبان پورت متفاوتی را مشخص کنید: [hostname:port] (به عنوان مثال "smtp1.example.com:225; canexample.com:25; canexample.com:25; نوع رمزگذاری, به عنوان مثال: (به عنوان مثال "tls://smtp1.example.com:587;ssl://smtp2.example.com:465").<br>میزبان ها به ترتیب امتحان می شوند.');
+
+htdocs/modules/system/language/english/help/blocksadmin.html
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- تغییر یافت define('_AM_SYSTEM_MODULES_ADMIN', 'XOOPS Module Administration');
+
+فایل های جدید:
+راهنمای کاربر
+htdocs/themes/xswatch4/language/english/main.php
+به عنوان کپی از xswatch/language/english/main.php شروع شد سپس:
+- افزوده شد define('THEME_TOOLBAR_DEBUGMODE', 'حالت اشکال زدایی');
+- افزوده شد define('THEME_TOOLBAR_THIS_MODULE', 'This Module');
+- افزوده شد define('THEME_PERMISSIONS_LEGEND', 'مجوزها و افسانه');
+- افزوده شد define('THEME_INBOX_ALERT', 'PM Alert');
+- افزوده شد define('THEME_INBOX_LINK', 'برای مشاهده صندوق ورودی خود اینجا را کلیک کنید!');
+- افزوده شد define('THEME_EVENT_DOWNLOADS', 'Event Downloads');
+- define('THEME_FILE_NAME', 'File') را اضافه کرد.
+- افزوده شد define('THEME_FILE_SIZE', 'Size');
+- افزوده شد define('THEME_CONTROL_NEXT', 'بعدی');
+- افزوده شد define('THEME_CONTROL_PREVIOUS', 'قبلی');
+
+htdocs/language/english/user.php
+- افزوده شد define('_US_DESCRIPTIONMIN', 'حداقل طول مورد نیاز: %s');
+- افزوده شد define('_US_DESCRIPTIONMAX', 'حداکثر طول: %s');
+
+htdocs/modules/system/language/english/admin/mailusers.php
+- افزوده شد define('_AM_SYSTEM_MAILUSERS_MAILTAGS5', '{X_NAME} نام یا نام را در صورت خالی چاپ خواهد کرد');
+
+htdocs/modules/system/language/english/admin/images.php
+- افزوده شد define("_AM_SYSTEM_IMAGES_SCATDELNG","نمی توان این دسته را حذف کرد");
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- افزوده شد define('_AM_SYSTEM_MODULES_INSTALL_THISMODULE', 'این ماژول مدیر');
+
+فایل های حذف شده:
+htdocs/modules/system/language/english/admin/users.php
+- deleted define('_AM_SYSTEM_USERS_MODIFYUSER', 'Modify User');
+- deleted define('_AM_SYSTEM_USERS_DELUSER', 'Delete User');
+- deleted define('_AM_SYSTEM_USERS_GO', 'Go!');
+
+================================
+2019/04/29: نسخه 2.5.10 نهایی
+================================
+اضافه/حذف شده تعریف میکند:
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- define('_AM_LABEL_BAN_BY_IP', 'Ban IPs on checked records:');
+- افزوده شد define('_AM_BUTTON_BAN_BY_IP', 'IP Ban!');
+- افزوده شد define('_AM_JS_BANCONFIRM', 'IP Bans Ok?');
+- افزوده شد define('_AM_MSG_BANNEDIP', 'IPها ممنوع هستند');
+- افزوده شد define('_AM_ADMINSTATS_TITLE', 'خلاصه گزارش محافظ');
+
+htdocs/xoops_lib/modules/protector/language/english/modinfo.php
+- define اضافه شد($constpref . '_ADMINSTATS', 'Overview');
+- تعریف اضافه شد ($constpref . '_BANIP_TIME0DSC', 'زمان تعلیق در ثانیه برای ممنوعیت خودکار IP');
+
+htdocs/language/english/uploader.php
+- افزوده شد define('_ER_UP_INDEXNOTSET', 'تلاش برای واکشی چندین فایل, فهرست باید تنظیم شود.');
+
+htdocs/language/english/admin.php
+- افزوده شد define('_AD_WARNING_OLD_PHP', 'WARNING: ارتقاء به نسخه جدیدتر PHP را در نظر بگیرید. نسخه %s یا جدیدتر توصیه می شود و در نسخه های XOOPS آینده مورد نیاز خواهد بود.');
+
+تعاریف تغییر کرد
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- define('_AM_TXT_HOWTOCHANGEDB',"If you want to change prefix,<br> edit %s/data/secure.php manually.<br><br>define('XOOPS_DB_PREFIX', '<b>%s</b>');");
+
+htdocs/install/english/welcome.php
+- نسخه پیشنهادی PHP تغییر کرد, بخش یادداشتهای ویژه برای SELinux اضافه شد
+
+/home/richard/sites/x258i/htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- در تعریف '_AM_MODULEADMIN_ADMIN_FOOTER', پیوندهای XOOPS را به 'https://xoops.org' تغییر داد
+
+فایل های جدید:
+راهنمای کاربر
+n/a
+
+===============================
+2017/08/01: نسخه 2.5.9 نهایی
+===============================
+اضافه/حذف شده تعریف میکند
+
+htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- افزوده شد define('_AM_MODULEADMIN_ABOUT_AMOUNT', 'مبلغ');
+- افزوده شد define('_AM_MODULEADMIN_ABOUT_AMOUNT_TTL', 'لطفاً مبلغ USD را وارد کنید به عنوان مثال 25.00 دلار');
+- افزوده شد define('_AM_MODULEADMIN_ABOUT_AMOUNT_CURRENCY', 'USD');
+- افزوده شد define('_AM_MODULEADMIN_ABOUT_AMOUNT_SUGGESTED', '25.00');
+- افزوده شد define('_AM_MODULEADMIN_ABOUT_AMOUNT_PATTERN', '\\$?[0-9]+(,[0-9]{3})*(\\.[0-9]{0,2})?$');
+- افزوده شد define('_AM_MODULEADMIN_ABOUT_DONATE_IMG_ALT', 'با استفاده از PayPal یا یک کارت اعتباری اصلی آنلاین اهدا کنید!');
+
+htdocs/install/language/english/install.php
+*نکته* نصب کننده به طور قابل توجهی تغییر کرده است, بنابراین این فایل باید از نزدیک بررسی شود
+- افزوده شد define("CURL_HTTP", "کتابخانه URL مشتری (cURL)");
+- افزوده شد define('XOOPS_COOKIE_DOMAIN_LABEL', 'دامنه کوکی برای وب سایت');
+- افزوده شد define('XOOPS_COOKIE_DOMAIN_HELP', 'دامنه برای تنظیم کوکی ها. ممکن است خالی باشد, میزبان کامل از URL (www.example.com), یا دامنه ثبت شده بدون زیر دامنه (example.com) برای اشتراک گذاری در بین زیر دامنه ها (www.example.com و blog.example).
+- افزوده شد define('INTL_SUPPORT', 'عملکردهای بین المللی');
+- افزوده شد define('XOOPS_SOURCE_CODE', "XOOPS در GitHub");
+- افزوده شد define('XOOPS_INSTALLING', 'Installing');
+- افزوده شد define('XOOPS_ERROR_ENCOUNTERED', 'Error');
+- افزوده شد define('XOOPS_ERROR_SEE_BELOW', 'برای پیامها به زیر مراجعه کنید.');
+- افزوده شد define('MODULES_AVAILABLE', 'Available Modules');
+- افزوده شد define('INSTALL_THIS_MODULE', 'Add %s');
+
+htdocs/install/language/english/finish.php
+- تغییر برای ارجاع کاربران جدید به xoops.org برای اطلاعات در مورد ماژول ها و تم ها
+
+htdocs/language/english/global.php
+- افزوده شد define('_UPLOAD', 'Upload');
+- افزوده شد define('_SELECTFILES', 'Select files');
+- افزوده شد define('_DROPFILESHERE', 'فایل ها را اینجا رها کنید');
+- افزوده شد define('_RETRY', 'Retry');
+- افزوده شد define('_OK', 'Ok');
+- define('_FORMATPROGRESS', '{percent}% of {total_size}');
+- افزوده شد define('_FAILUPLOAD', 'آپلود انجام نشد!');
+- افزوده شد define('_WAITINGFORRESPONSE', 'در حال پردازش...');
+- افزوده شد define('_PAUSED', 'Paused');
+- افزوده شد define('_PROCESSINGDROPPEDFILES', 'در حال پردازش فایل های حذف شده...');
+- add define('_TYPEERROR', '{file} دارای پسوند نامعتبر است. پسوندهای معتبر: {extensions}!');
+- define('_SIZEERROR', '{file} خیلی بزرگ است, حداکثر اندازه فایل {sizeLimit} است!');
+- افزوده شد define('_MINSIZEERROR', '{file} خیلی کوچک است, حداقل اندازه فایل {minSizeLimit} است!');
+- add define('_EMPTYERROR', '{file} خالی است, لطفاً فایلها را دوباره بدون آن انتخاب کنید!');
+- define('_NOFILESERROR', 'هیچ فایلی برای آپلود وجود ندارد!');
+- افزود: define('_TOOMANYITEMSERROR', 'موارد بسیار زیادی ({netItems}) آپلود خواهند شد. محدودیت مورد {itemLimit} است!');
+- افزوده شد define('_MAXHEIGHTIMAGEERROR', 'تصویر خیلی بلند است!');
+- افزوده شد define('_MAXWIDTHIMAGEERROR', 'تصویر خیلی گسترده است!');
+- افزوده شد define('_MINHEIGHTIMAGEERROR', 'تصویر به اندازه کافی بلند نیست!');
+- افزوده شد define('_MINWIDTHIMAGEERROR', 'تصویر به اندازه کافی گسترده نیست!');
+- افزوده شد define('_RETRYFAILTOOMANYITEMS', 'تلاش مجدد انجام نشد - به حد مجاز فایل خود رسیده اید!');
+- افزود: define('_ONLEAVE', 'فایل ها در حال آپلود هستند, اگر اکنون از اینجا خارج شوید, آپلود لغو می شود!');
+- افزوده شد define('_UNSUPPORTEDBROWSERIOS8SAFARI', 'خطای غیرقابل جبران - این مرورگر به دلیل اشکالات جدی در iOS8 Safari اجازه آپلود فایل از هر نوع را نمی دهد. لطفاً از iOS8 Chrome استفاده کنید تا اپل این مشکلات را برطرف کند!');
+
+htdocs/language/english/uploader.php
+- افزوده شد define('_ER_UP_INISIZE', 'فایل آپلود شده از دستور upload_max_filesize در php.ini فراتر رفته است');
+- افزوده شد define('_ER_UP_FORMSIZE', 'فایل آپلود شده از دستورالعمل MAX_FILE_SIZE که در فرم HTML مشخص شده بود بیشتر است');
+- افزوده شد define('_ER_UP_PARTIAL', 'فایل آپلود شده فقط تا حدی آپلود شد');
+- افزوده شد define('_ER_UP_NOFILE', 'هیچ فایلی آپلود نشده');
+- افزوده شد define('_ER_UP_NOTMPDIR', 'فقدان یک پوشه موقت');
+- افزوده شد define('_ER_UP_CANTWRITE', 'نوشتن فایل روی دیسک انجام نشد');
+- define('_ER_UP_EXTENSION', 'بارگذاری فایل با پسوند متوقف شد. مشاهده phpinfo()');
+- افزوده شد define('_ER_UP_UNKNOWN', 'خطای آپلود ناشناخته');
+
+htdocs/language/english/user.php
+- deleted define('_US_USECOOKIE', 'ذخیره نام کاربری من در یک کوکی برای 1 سال');
+
+htdocs/modules/profile/language/english/admin.php
+- افزوده شد define('_PROFILE_AM_CANNOTDEACTIVATEWEBMASTERS', 'شما نمی توانید حساب وب مستر را غیرفعال کنید');
+
+htdocs/modules/system/language/english/admin/comments.php
+- define('_MP_DELETECOUNT', 'تعداد اعضای گروه خیلی زیاد است (> 4000)' اضافه شد.
+
+htdocs/modules/system/language/english/admin/userrank.php
+- افزوده شد define('_AM_SYSTEM_USERRANK_ERROR', 'Errors');
+
+upgrade/language/english/upgrade.php
+- افزوده شد define('_LANGUAGE', 'Language');
+- افزوده شد define('_SUPPORT', 'Support');
+- افزوده شد define('_XOOPS_SOURCE_CODE', 'XOOPS در GitHub');
+- define('_PATCH_COUNT', 'Patch Sets');
+- افزوده شد define('_USERNAME_PLACEHOLDER', 'نام کاربری شما');
+- افزوده شد define('_PASSWORD_PLACEHOLDER', 'رمز عبور شما');
+- افزوده شد define('_CONTINUE', 'Continue');
+- افزوده شد define('XOOPS_ERROR_ENCOUNTERED', 'Error');
+- افزوده شد define('XOOPS_ERROR_SEE_BELOW', 'برای پیامها به زیر مراجعه کنید.');
+
+htdocs/themes/xbootstrap/language/english/main.php
+- افزوده شد define("THEME_USER_WELCOME", "Welcome");
+
+فایل های جدید:
+راهنمای کاربر
+- htdocs/modules/system/themes/transition/language/english/admin.php
+- htdocs/modules/system/themes/transition/language/english/localsupport.php
+
+- ارتقا/زبان/انگلیسی/
+*نکته* کد ارتقا به طور قابل توجهی تغییر کرده است, بنابراین این فایل ها باید از نزدیک بررسی شوند
+- همه فایلهای هر وصله زبان از فهرستهای پچ به ارتقا/زبان/* منتقل شدند
+  یعنی ارتقا/upd-2.0.18-to-2.3.0/language/english.php
+  upgrade/language/english/upd-2.0.18-to-2.3.0.php
+
+- ارتقا/language/english/support.php (همانند htdocs/install/language/english/support.php)
+- ارتقا/زبان/انگلیسی/welcome.php
+
+===============================
+2016/05/27: نسخه 2.5.8
+===============================
+اضافه/حذف شده تعریف میکند
+
+/install/language/english/install.php
+/modules/system/language/english/admin/modulesadmin.php
+- تعریف اضافه شد('_AM_SYSTEM_MODULES_INSTALL_MORE'"نصب ماژول های بیشتر");
+
+/modules/system/language/english/admin/users.php
+define('_AM_SYSTEM_USERS_ACTIVATE', 'فعال کردن کاربر');
+
+/modules/system/language/english/blocks.php
+define('_MB_SYSTEM_BLOCK_HEIGHT',"ارتفاع بلوک (خطوط)");
+
+install/language/english/install.php
+define('CHMOD_CHGRP_REPEAT', 'تلاش مجدد');
+define('CHMOD_CHGRP_IGNORE', 'استفاده به هر حال');
+define('CHMOD_CHGRP_ERROR', 'نصب کننده ممکن است نتواند فایل پیکربندی %1$s را بنویسد.<p>PHP در حال نوشتن فایلها در زیر کاربر %2$s و گروه %3$s است.<p>وحشتناک
+
+تعاریف تغییر کرد
+xoops_lib/modules/protector/language/english/modinfo.php
+تعریف کنید($constpref . '_HIJACK_TOPBITDSC', ...
+
+/modules/system/themes/default/language/english/admin.php
+define('_OXYGEN_CODESVN', 'Code Repository');
+
+install/language/english/install.php
+define('SAVED_MAINFILE', 'تنظیمات ذخیره شد');
+define('ERR_NEED_WRITE_ACCESS', 'سرور باید به فایلها و پوشههای زیر دسترسی نوشتن داشته باشد<br />(یعنی <em>chmod 775 directory_name</em> در سرور UNIX/LINUX)<br />اگر آنها در دسترس نیستند یا به درستی ایجاد نمیشوند, لطفاً بهصورت دستی مجوز ایجاد کنید و تنظیم کنید.');
+define('ERR_COPY_MAINFILE', 'نمی توان فایل توزیع را در %s کپی کرد');
+define('ERR_WRITE_MAINFILE', 'نمیتوان در %s نوشت. لطفاً مجوز فایل را بررسی کنید و دوباره امتحان کنید.');
+define('ERR_READ_MAINFILE', 'نمیتوان %s را برای خواندن باز کرد');
+
+/modules/system/themes/zetadigme/language/english/admin.php
+define('_MD_CODESVN', 'Code Repository');
+
+فایل های جدید:
+راهنمای کاربر
+/language/english/stopwords.php
+/language/english/xmf.php
+
+نمونه کلاس XoopsMailerLocal به روز شده:
+htdocs/language/english/xoopsmailerlocal.php
+
+===============================
+2014/06/14: نسخه 2.5.7 نهایی
+===============================
+اضافه/حذف شده تعریف میکند
+
+/install/language/english/install.php
+- افزوده شد define('WRITTEN_LICENSE',"کلید مجوز XOOPS نوشته شده %s: <strong>%s</strong>");
+
+===============================
+2014/03/18: نسخه 2.5.7 RC1
+===============================
+اضافه/حذف شده تعریف میکند
+
+/modules/system/language/english/admin.php
+- تعریف اضافه شد('_AM_SYSTEM_USAGE'"استفاده");
+- افزوده شد define('_AM_SYSTEM_ACTIVE','Active');
+
+
+===============================
+2012/04/15: نسخه 2.5.5
+===============================
+اضافه/حذف شده تعریف میکند
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- افزوده شد define("_AM_MODULEADMIN_HOME", "Home");
+- افزوده شد define("_AM_MODULEADMIN_DASHBOARD", "داشبورد");
+- افزوده شد define("_AM_MODULEADMIN_ABOUT", "About");
+- افزوده شد define("_AM_MODULEADMIN_PERMISSIONS", "Permissions");
+- اضافه شد define("_AM_MODULEADMIN_ABOUT_RELEASEDATE","Released: ");
+- افزوده شد define("_AM_MODULEADMIN_ABOUT_AUTHOR","نویسنده: ");
+- define("_AM_MODULEADMIN_ABOUT_CREDITS","اعتبار: ");
+- افزودن define("_AM_MODULEADMIN_ABOUT_LICENSE","مجوز: ");
+- افزوده شد define("_AM_MODULEADMIN_ABOUT_AUTHOR_NAME","نام نویسنده: ");
+- افزوده شد define("_AM_MODULEADMIN_ABOUT_AUTHOR_INFO","اطلاعات نویسنده");
+- add define("_AM_MODULEADMIN_ADMIN_FOOTER", "<div class='center smallsmall italic pad5'>این ماژول توسط <a class='tooltip' rel='external' href='http://xoops.org/' title='Visit XOOPS Community'>XOOPSv>" نگهداری می شود.
+
+/language/english/calendar.php
+- افزوده شد define("_CAL_FORMAT","Y-m-d");
+
+/xoops_lib/modules/protector/language/english/modinfo.php
+
+- تعریف اضافه شد($constpref."_ADMINHOME","Home");
+- تعریف اضافه شد($constpref."_ADMINABOUT","درباره");
+- تعریف اضافه شد($constpref.'_STOPFORUMSPAM_ACTION','توقف هرزنامه انجمن');
+- define اضافه شد($constpref.'_STOPFORUMSPAM_ACTIONDSC','داده های POST را در برابر هرزنامه های ثبت شده در پایگاه داده www.stopforumspam.com بررسی می کند. به php CURL lib نیاز دارد.');
+
+
+/install/language/english/install.php
+- افزوده شد define("FILTER_FUNCTIONS", "Filter functions");
+
+/language/english/global.php
+- افزوده شد define('_DBDATESTRING', 'Y-m-d');
+- define('_DBTIMESTRING', 'H:i:s');
+- افزوده شد define('_DBTIMESTAMPSTRING', 'Y-m-d H:i:s');
+
+/language/english/pmsg.php
+- افزوده شد define('_MD_PM_READ', 'Already Read');
+
+/modules/system/language/english/admin.php
+- افزوده شد define("_AM_SYSTEM_UNINSTALL","Uninstall");
+
+همچنین ببینید:
+/modules/profile/docs/lang_diff.txt
+
+===============================
+2011/11/17: نسخه 2.5.4
+===============================
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+_AM_MODULEADMIN_CONFIG_DB
+_AM_MODULEADMIN_CONFIG_ADMIN
+
+===============================
+2011/10/10: نسخه 2.5.4 RC
+===============================
+
+فایل های جدید:
+راهنمای کاربر
+modules/pm/language/english/help/help.html
+modules/profile/language/english/help/help.html
+modules/protector/language/english/help/help.html
+
+اضافه/حذف شده تعریف میکند
+
+/language/english/pmsg.php
+delete define('_MD_PM_READ', 'Already Read');
+
+/language/english/user.php
+- افزوده شد define('_US_SKYPE', 'Skype');
+- افزوده شد define('_US_FACEBOOK', 'Facebook');
+
+/modules/pm/language/english/main.php
+- حذف شده define("_MD_PM_RECEIVE","RECEIVE");
+- deleted define("_MD_PM_POST","POST");
+- حذف شده define("_MD_PM_READBOX","READBOX");
+- deleted define("_MD_PM_RSAVEBOX","Receive_SAVEBOX");
+- حذف شده define("_MD_PM_SENTBOX","SENTBOX");
+- deleted define("_MD_PM_PSAVEBOX","Post_SAVEBOX");
+- deleted define("_MD_PM_SAVED","با موفقیت ذخیره شد");
+- حذف شده define("_MD_PM_TOC","از: ");
+- deleted define("_MD_PM_UID","شناسه فرستنده");
+
+/language/english/findusers.php
+- افزوده شد define('_MA_USER_FACEBOOK', 'Facebook Link'); // انجام دادن
+- افزوده شد define('_MA_USER_SKYPE', 'Skype Link');//TO DO
+
+/modules/pm/language/english/modinfo.php
+- define("_MI_PM_ABOUT", "About") اضافه شد.
+
+/modules/profile/language/english/admin.php
+- افزوده شد define('_PROFILE_AM_ACTION', 'Action');
+
+/modules/profile/language/english/modinfo.php
+- define("_PROFILE_MI_ABOUT", "About") اضافه شد.
+- افزوده شد define("_PROFILE_MI_HOME", "Home");
+
+
+/modules/system/language/english/admin/preferences.php
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_GENERAL","General Settings");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_USERSSETTINGS","تنظیمات اطلاعات کاربر");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_METAFOOTER","Meta Tags and Footer");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_CENSOR","گزینه های سانسور کلمه");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_SEARCH","گزینه های جستجو");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_MAILER","راه اندازی ایمیل");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_AUTHENTICATION","گزینه های احراز هویت");*/
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_GENERAL","A Fare");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_USERSETTINGS","A Fare");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_METAFOOTER","A Fare");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_CENSOR","A Fare");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_SEARCH","A Fare");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_MAILER","A Fare");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_AUTHENTICATION","A Fare");
+- deleted define("_MD_AM_LOADINGIMG", "نمایش در حال بارگیری... تصویر؟");
+- deleted define("_MD_AM_CHNGUTHEME", "Change all users' theme");
+
+/modules/system/language/english/admin/users.php
+- افزوده شد define("_AM_SYSTEM_USERS_ACCEPT_EMAIL","پذیرش ایمیل از مدیر");
+
+- deleted define("_AM_SYSTEM_USERS_NAV_MANAGER","مدیر کاربران");
+- deleted define("_AM_SYSTEM_USERS_USERPOST","پست های کاربر");
+- deleted define("_AM_SYSTEM_USERS_STORIES","Stories");
+- حذف شده define("_AM_SYSTEM_USERS_COMMENTS","Comments");
+- deleted define("_AM_SYSTEM_USERS_PTBBTSDIYT","دکمه زیر را فشار دهید تا دادهها همگامسازی شوند اگر فکر میکنید اطلاعات پستهای کاربر بالا به نظر وضعیت واقعی را نشان نمیدهند");
+- deleted define("_AM_SYSTEM_USERS_CNGTCOM","نمی توان کل نظرات را دریافت کرد");
+- deleted define("_AM_SYSTEM_USERS_CNGTST","نمی توان کل داستان ها را دریافت کرد");
+- deleted define("_AM_SYSTEM_USERS_LIST","List");
+- deleted define("_AM_SYSTEM_USERS_USERPOST","پست های کاربر");
+- deleted define("_AM_SYSTEM_USERS_STORIES","Stories");
+- حذف شده define("_AM_SYSTEM_USERS_COMMENTS","Comments");
+- deleted define("_AM_SYSTEM_USERS_PTBBTSDIYT","دکمه زیر را فشار دهید تا داده ها همگام شوند اگر فکر می کنید اطلاعات پست های کاربر بالا وضعیت واقعی را نشان نمی دهد");
+- deleted define("_AM_SYSTEM_USERS_CNGTCOM","همه نظرات دریافت نشد");
+- deleted define("_AM_SYSTEM_USERS_CNGTST","همه داستان ها را دریافت نکردم");
+- deleted define("_AM_SYSTEM_USERS_LIST","List");
+
+xoops_lib/modules/protector/language/english/admin.php
+- افزوده شد define("_AM_ADV_REGISTERGLOBALS2","و در خط زیر قرار دهید:");
+
+فایل های تغییر یافته:
+
+/modules/system/language/english/admin/users.php (Mamba)/
+/language/english/mail_template/activated.tpl
+/language/english/mail_template/adminactivate.tpl
+/language/english/mail_template/lostpass1.tpl
+/language/english/mail_template/lostpass2.tpl
+/language/english/mail_template/register.tpl
+/language/english/mail_template/welcome.tpl
+/modules/system/language/english/admin/avatars.php
+/modules/system/language/english/admin/banners.php
+/modules/system/language/english/admin/blocksadmin.php
+/modules/system/language/english/admin/comments.php
+/modules/system/language/english/admin/preferences.php
+/modules/system/language/english/admin/userrank.php
+/modules/system/language/english/admin/users.php
+/modules/system/language/english/help/mailusers.html
+/modules/system/language/english/help/preferences.html
+/modules/system/language/english/admin.php
+/modules/system/language/english/blocks.php
+/modules/system/language/english/modinfo.php
+/modules/system/themes/default/language/english/admin.php
+/modules/system/themes/zetadigme/language/english/admin.php
+/themes/suico/language/english/main.php
+/themes/zetagenesis/language/english/main.php
+
+
+===============================
+2011/10/05: نسخه 2.5.4 بتا
+===============================
+- چندین ترجمه انگلیسی به روز شده (DCrussader/Mamba)
+- زبان حذف شده/english/calendar.php _CAL_DEF_DATE_FORMAT
+- زبان حذف شده/english/calendar.php _CAL_TT_DATE_FORMAT
+- ماژولهای حذف شده/سیستم/زبان/انگلیسی/admin/users.php _AM_SYSTEM_USERS_NAV_MANAGER
+- ماژولها/system/language/english/admin/preferences حذف شده.php _MD_AM_LOADINGIMG
+- modules/system/language/english/admin/preferences حذف شده.php _MD_AM_CHNGUTHEME
+- ماژولهای حذف شده/pm/language/english/admin/main.php _MD_PM_RECEIVE, _MD_PM_POST, _MD_PM_READBOX, _MD_PM_RSAVEBOX, _MD_PM_SENTBOX, _MD_PM_PSAVEBOX, _MD_PM_SAVED, _MD_PM_TOC
+- اضافه شد /modules/profile/language/english/admin.php _PROFILE_AM_ACTION
+- اضافه شد /modules/profile/language/english/main.php _PROFILE_MI_ABOUT
+- اضافه شد /modules/profile/language/english/main.php _PROFILE_MI_HOME
+- اضافه شد /modules/pm/language/english/modinfo.php _MI_PM_ABOUT
+- اضافه شده ماژولها/system/language/english/admin/users.php _AM_SYSTEM_USERS_FACEBOOK, _AM_SYSTEM_USERS_SKYPE
+- اضافه شدن زبان/انگلیسی/user.php _US_SKYPE, _US_FACEBOOK
+
+xoops_lib/modules/protector/language/english/modinfo.php
+- تعریف اضافه شد($constpref.'_STOPFORUMSPAM_ACTION','توقف هرزنامه انجمن');
+- define اضافه شد($constpref.'_STOPFORUMSPAM_ACTIONDSC','داده های POST را در برابر هرزنامه های ثبت شده در پایگاه داده www.stopforumspam.com بررسی می کند. به php CURL lib نیاز دارد.');
+
+
+
+===============================
+2011/09/06: نسخه 2.5.2 RC
+===============================
+ - اضافه شده زبان/انگلیسی/misc.php _MSC_CLICK_TO_OPEN_IMAGE, _MSC_RESIZED_IMAGE, _MSC_ORIGINAL_IMAGE
+ - اضافه شدن زبان/انگلیسی/pmsg.php _MD_PM_SURE_TO_DELETE, _MD_PM_READ
+ - ماژولهای اضافه شده/pm/language/english/admin/main.php _MD_PM_READ, _MD_PM_SUBJECT_ICONS
+ - modules\system/language/english/admin/tplsets.php _AM_SYSTEM_TEMPLATES_SET
+ - ماژول ها/سیستم/موضوع/پیش فرض/زبان/انگلیسی/admin/admin.php حذف شده _OXYGEN_XOOPSENGINE
+ - حذف ماژولها/system/language/english/admin/blocksadmin.php _AM_SYSTEM_BLOCKS_SAVE
+ - اضافه شدن زبان/انگلیسی/calendar.php _CAL_DEF_DATE_FORMAT
+ - اضافه شدن زبان/انگلیسی/calendar.php _CAL_TT_DATE_FORMAT
+
+===============================
+2011/03/15: نسخه 2.5.1 RC
+===============================
+
+ثابت های زبان اضافه شده:
+  modules/system/language/english/admin/images.php _AM_SYSTEM_IMAGES_URL
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+
+ثابت های زبان اصلاح شده:
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_ABOUT_TEXT, _OXYGEN_WEBSITE
+  modules/system/language/english/helper/help_center.html, modulesadmin.html
+
+ثابت های زبان حذف شده:
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_KEY, _OXYGEN_TEXYTEN _OXYGEN_POWERED_BY
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_KEY, _OXYGEN_TEXYTEN _OXYGEN_POWERED_BY
