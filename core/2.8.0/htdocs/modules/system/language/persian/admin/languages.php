@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'پرچم (اختیاری)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'پرچم خودکار (بر اساس زبان)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'یک پرچم به طور خودکار اختصاص داده می شود. یک PNG محلی از تصاویر/پرچم‌ها برای لغو آن انتخاب کنید، یا نام فایل را پاک کنید تا انتخاب خودکار بازیابی شود.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'پرچم به‌طور خودکار اختصاص داده می‌شود. پرچم دیگری از images/flags انتخاب کنید، یا برای بازگشت، پرچم خودکار را برگزینید.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'نتایج را دانلود کنید');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'دانلود و نصب شد');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP به مرورگر ارسال شد (نصب نشده)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'فایل منبع %d به روز ش
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'پیش نمایش کد');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'بر اساس نام یا کد زبان فیلتر کنید');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'انتخاب شده (از جمله ردیف های پنهان):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'نمایش زبان مرورگر به بازدیدکنندگان جدید، اگر آن زبان در اینجا فعال باشد');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'در غیر این صورت بازدیدکنندگان جدید زبان پیش‌فرض را می‌بینند. بلوک زبان و زبان نمایه کاربر همیشه اولویت دارند.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'حافظه پنهان ترجمه را پاک کنید');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'ترجمه ها را پس از ویرایش های دستی بازخوانی کنید. همچنین تمام حافظه پنهان خروجی Smarty ارائه شده را پاک می کند.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'حافظه پنهان خروجی Smarty ترجمه و ارائه شده پاک شد.');

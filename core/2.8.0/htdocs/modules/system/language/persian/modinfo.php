@@ -96,4 +96,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'سیستم مدیریت منوی داخ�
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'فعال‌سازی مدیریت زبان‌ها');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'مدیریت رجیستری زبان‌های محلی، بسته‌های زبان، بررسی‌های سلامت و بازنویسی ترجمه‌های سایت.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'شروع با زبان مرورگر');
 define('_MI_SYSTEM_BNAME14', 'تعویض‌کننده زبان');
