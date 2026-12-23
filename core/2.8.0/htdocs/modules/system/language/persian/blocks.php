@@ -52,3 +52,13 @@ define('_MB_SYSTEM_BLOCK_HEIGHT', 'ارتفاع بلوک (خطوط)');
 
 // 2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "بلوک 'محتواهای در انتظار' از XOOPS 2.5.11 منسوخ شده است، لطفاً از ماژول Waiting استفاده کنید");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'زبان');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'نحوه نمایش زبان');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'جدول پرچم‌ها');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'پرچم‌ها و نام‌های بومی');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'فقط نام‌های بومی');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'فهرست کشویی');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'ستون‌ها (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'عرض پرچم به پیکسل (16–48)');

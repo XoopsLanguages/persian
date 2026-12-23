@@ -11,7 +11,7 @@ define('_AM_TH_محاجم', 'AGENT');
 define('_AM_TH_TYPE', 'نوع');
 define('_AM_TH_DESCRIPTION', 'توضیحات');
 define('_AM_TH_BADIPS','IPهای بد<br><br><span style="font-weight:normal;">هر IP را در یک خط بنویسید<br>خالی بودن به معنای مجاز بودن همه IPها است</span>');
-define('_AM_TH_GROUP1IPS','IPهای مجاز برای گروه=1<br><br><span style="font-weight:normal;">هر IP را در یک خط بنویسید.<br>192.168. یعنی 192.168.*<br>خالی بودن به معنای مجاز بودن همه IPها است</span>');
+define('_AM_TH_GROUP1IPS','IPهای مجاز برای گروه=۱<br><br><span style="font-weight:normal;">در هر خط یک نشانی یا پیشوند وارد کنید. پیشوندها با نقطه یا دونقطه پایان می‌یابند (192.168. یا 2001:db8:).<br>IP فعلی خود را وارد کنید یا برای مجاز شمردن همهٔ IPها خالی بگذارید.</span>');
 define('_AM_LABEL_COMPACTLOG', 'فشردهسازی گزارش');
 define('_AM_BUTTON_COMPACTLOG', 'فشردهسازی!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'رکوردهای تکراری (IP، نوع) حذف خواهند شد');
@@ -70,3 +70,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'ساعت گذشته');
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
 define('_AM_TH_IP', 'IP');
+
+// ---- scaffolded for [persian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'هیچ‌یک از دو فهرست ذخیره نشد. نشانی‌ها یا پیشوندهای معتبر گروه ۱ را که شامل IP فعلی شما باشند وارد کنید، یا برای مجاز شمردن همهٔ IPها فیلد را خالی بگذارید.');

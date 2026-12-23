@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'پیوندها');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'موارد');
+
+// ---- scaffolded for [persian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'هیچ اطلاعیهٔ امنیتی منتشرشده‌ای نسخهٔ نصب‌شده‌ای را پوشش نمی‌دهد (با Packagist بررسی شد).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'بررسی اطلاعیه‌های امنیتی در دسترس نیست.');

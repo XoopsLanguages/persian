@@ -318,3 +318,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [persian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'نمایش رمز عبور');
+define('_HIDE_PASSWORD', 'پنهان کردن رمز عبور');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'حساب ذخیره نشد: خواندن سطح فعلی آن ممکن نبود. لطفاً دوباره تلاش کنید.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'حساب فعال نشد: فراموش کردن دستگاه‌های به‌یادسپرده‌شدهٔ آن ممکن نبود. لطفاً دوباره تلاش کنید.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'حساب ذخیره نشد: سطح آن در این فاصله توسط شخص دیگری تغییر کرده است. حساب را دوباره بارگذاری کنید و دوباره تلاش کنید.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'ذخیرهٔ حساب ممکن نبود.');

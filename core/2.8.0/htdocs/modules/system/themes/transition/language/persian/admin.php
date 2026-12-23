@@ -59,3 +59,9 @@ define('_OXYGEN_HELP_DESC_3', 'اگر برای استفاده از XOOPS به ک
 
 // 2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'بستههای Composer');
+
+// ---- scaffolded for [persian] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'ویرایشگرها');
+define('_OXYGEN_DARK_MODE', 'حالت تاریک');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'هیچ اطلاعیهٔ امنیتی منتشرشده‌ای نسخهٔ نصب‌شده‌ای را پوشش نمی‌دهد (با Packagist بررسی شد).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'بررسی اطلاعیه‌های امنیتی در دسترس نیست.');

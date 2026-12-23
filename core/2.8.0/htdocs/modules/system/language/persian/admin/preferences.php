@@ -328,3 +328,33 @@ define('_MD_AM_TWOFACTORMODE', 'احرازهویت دومرحله‌ای');
 define('_MD_AM_TWOFACTORMODEDSC', 'خاموش هر بررسی عامل دوم را متوقف می‌کند در حالی که ثبت‌نام هر عضو حفظ می‌شود. اختیاری به اعضا اجازه می‌دهد یک برنامه احرازهویت یا کدهای ایمیل ثبت کنند و از اعضایی که قبلاً ثبت‌نام کرده‌اند تأیید می‌خواهد.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'خاموش (متوقف‌شده)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'اختیاری');
+
+// ---- scaffolded for [persian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'ویرایشگرها');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'دکمه‌های نوار ابزار SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'دکمه‌هایی که در نوار ابزار SCEditor نمایش داده می‌شوند. ترتیب و گروه‌بندی استاندارد آن‌ها حفظ می‌شود؛ برای پنهان کردن یک دکمه، انتخاب آن را بردارید. دکمهٔ mp3 فقط وقتی نمایش داده می‌شود که افزونهٔ mp3 در فایل config.php مربوط به textsanitizer (xoops_data/configs/textsanitizer/) روشن باشد.');
+define('_MD_AM_SCEDITOR_PLUGINS', 'افزونه‌های SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'افزونه‌های اختیاری SCEditor برای بارگذاری: autosave (متن ارسال‌نشده را بازیابی می‌کند)، autoyoutube (پیوندهای YouTube چسبانده‌شده را به ویدیو تبدیل می‌کند)، plaintext (چسباندن به‌صورت متن ساده)، undo (تاریخچهٔ واگرد/ازنو).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'شکلک‌ها در SCEditor فعال شوند؟');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'دکمهٔ شکلک را نمایش می‌دهد و کدهای شکلک را هنگام تایپ به تصویر تبدیل می‌کند. شکلک‌ها از سامانه > شکلک‌ها می‌آیند.');
+define('_MD_AM_SCEDITOR_RESIZE', 'تغییر اندازهٔ SCEditor مجاز باشد؟');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'به کاربران اجازه می‌دهد لبهٔ پایینی را بکشند و اندازهٔ ویرایشگر را تغییر دهند.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'SCEditor با محتوا بزرگ شود؟');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'با بلندتر شدن متن، ارتفاع ویرایشگر را خودکار افزایش می‌دهد.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'غلط‌یاب املایی در SCEditor فعال شود؟');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'هنگام تایپ از غلط‌یاب املایی مرورگر استفاده می‌کند.');
+define('_MD_AM_SCEDITOR_WIDTH', 'عرض SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'عرض پیش‌فرض، برای نمونه 100% یا 600px. ماژولی که عرض خودش را تعیین کند آن را نگه می‌دارد.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'ارتفاع SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'ارتفاع پیش‌فرض، برای نمونه 400px. ماژولی که ارتفاع خودش را تعیین کند آن را نگه می‌دارد.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'دستهٔ رهاسازی تصویر در SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'شناسهٔ دستهٔ تصاویری که تصاویر رهاشده یا چسبانده‌شده در ویرایشگر را دریافت می‌کند (به سامانه > تصاویر مراجعه کنید). مقدار 0 این قابلیت را خاموش می‌کند. فقط کاربران واردشده‌ای که اجازهٔ بارگذاری در آن دسته را دارند می‌توانند تصویر رها کنند.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— پیش‌فرض سایت —');

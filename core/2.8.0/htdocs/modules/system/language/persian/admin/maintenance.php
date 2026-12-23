@@ -61,3 +61,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'رکورد(ها)');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>شما میتوانید نگهداری سادهای از نصب XOOPS خود انجام دهید: کش و جدول جلسات خود را پاک کرده و نگهداری جداول خود را انجام دهید.</li>
 </ul>');
+
+// ---- scaffolded for [persian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'ایجاد یا محافظت از پوشهٔ پشتیبان ممکن نبود، بنابراین هیچ پشتیبانی نوشته نشد.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'پشتیبان نوشته شد، اما محدود کردن مجوزهای آن به مالک (0600) ممکن نبود. پیش از آنکه فایل را روی سرور بگذارید آن را بررسی کنید.');

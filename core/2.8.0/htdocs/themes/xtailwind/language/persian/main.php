@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'برای مشاهده صندوق ورودی اینج
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'ویرایش این بلوک');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'ویرایش بلوک‌ها');
+define('THEME_TOOLBAR_SETTINGS', 'تنظیمات');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'پیکربندی سیستم');
+define('THEME_TOOLBAR_PREFERENCES', 'ترجیحات');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'ماژول سیستم');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'تنظیمات عمومی');
+define('THEME_TOOLBAR_MENUS', 'منوها');
+define('THEME_TOOLBAR_LANGUAGES', 'زبان‌ها');
+define('THEME_TOOLBAR_TOOLS', 'ابزارها');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'گزینه‌های سیستم');
+define('THEME_TOOLBAR_MODULES', 'ماژول‌ها');
+define('THEME_TOOLBAR_BLOCKS', 'بلوک‌ها');
+define('THEME_TOOLBAR_TEMPLATES', 'قالب‌ها');
+define('THEME_TOOLBAR_MAINTENANCE', 'نگهداری');
+define('THEME_TOOLBAR_DEBUGMODE', 'حالت اشکال‌زدایی');
+define('THEME_TOOLBAR_THIS_MODULE', 'این ماژول');
+define('THEME_TOOLBAR_USER_TOOLS', 'کاربر');
+define('THEME_TOOLBAR_USERS', 'کاربران');
+define('THEME_TOOLBAR_GROUPS', 'گروه‌ها');
+define('THEME_TOOLBAR_RANKS', 'رتبه‌ها');
+define('THEME_TOOLBAR_FIND', 'جستجو');
+define('THEME_TOOLBAR_MAIL', 'ایمیل');
+define('THEME_TOOLBAR_COMMENTS', 'نظرات');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'تصویر');
+define('THEME_TOOLBAR_IMAGES', 'تصاویر');
+define('THEME_TOOLBAR_AVATARS', 'آواتارها');
+define('THEME_TOOLBAR_SMILIES', 'شکلک‌ها');
+define('THEME_TOOLBAR_BANNERS', 'بنرها');

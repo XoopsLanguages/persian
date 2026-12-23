@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'عرض:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'ارتفاع:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'پیوند ویکی');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'صفحه ویکی:');
+
+// ---- scaffolded for [persian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'صوت MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'نشانی MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'بارگذاری تصویر ممکن نبود:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'تصویر بزرگ‌تر از حد مجاز این دستهٔ تصاویر است.');

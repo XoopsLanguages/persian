@@ -79,3 +79,7 @@ define('_AM_SYSTEM_ACTIVE', 'فعال');
 // Menus
 define('_AM_SYSTEM_MENUS', 'منوها');
 define('_AM_SYSTEM_MENUS_DESC', 'منوهای پیمایش سایت را مدیریت کنید');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'زبان‌ها');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'مدیریت زبان‌های نصب‌شده رابط کاربری، وضعیت بسته‌های زبان و ترجمه‌های جایگزین سایت.');

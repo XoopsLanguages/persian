@@ -93,7 +93,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'پیام خصوصی');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'سیستم منو را فعال کنید');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'سیستم مدیریت منوی داخلی را برای پیمایش سایت فعال کنید');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'فعال‌سازی مدیریت زبان‌ها');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'مدیریت رجیستری زبان‌های محلی، بسته‌های زبان، بررسی‌های سلامت و بازنویسی ترجمه‌های سایت.');
 define('_MI_SYSTEM_BNAME14', 'تعویض‌کننده زبان');

@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'غیرفعال کردن نظرات');
 define('_CM_USER', 'نام');
 define('_CM_EMAIL', 'ایمیل');
 define('_CM_URL', 'وبسایت');
+
+// ---- scaffolded for [persian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'ذخیرهٔ نظر ممکن نبود.');

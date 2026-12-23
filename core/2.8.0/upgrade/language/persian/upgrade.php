@@ -37,3 +37,6 @@ define('_CONTINUE', 'ادامه');
 define('XOOPS_ERROR_ENCOUNTERED', 'خطا');
 define('XOOPS_ERROR_SEE_BELOW', 'پیامها را در زیر ببینید.');
 define('_FILE_ACCESS_ERROR', 'ناتوانی در دسترسی به فایل %s');
+
+// ---- scaffolded for [persian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'تغییر وضعیت ناوبری');

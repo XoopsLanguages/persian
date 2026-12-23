@@ -58,3 +58,8 @@ define('_BANNERS_NO_ID', 'هیچ شناسه معتبری شناسایی نشد')
 //2.7.0
 
 define('_BANNERS_NO_FLASH', '>ببخشید، فایلهای Flash (.swf) دیگر پشتیبانی نمیشوند. لطفاً از فرمت ویدیویی مدرن استفاده کنید.');
+
+// ---- scaffolded for [persian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'از بخش مشتریان بنر خارج می‌شوید؟');
+define('_BANNERS_LOGGED_OUT', 'از بخش مشتریان بنر خارج شدید.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'آمار بنر %d به نشانی ایمیل حساب شما ارسال شود؟');
